@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chandra Riyanata | Portofolio Digital X PPLG A</title>
+  <link rel="stylesheet" href="style.css" />
+
+<style>
+</style>
+
+</head>
+<body>
+  <!-- Navigasi Konsisten -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="brand">Chandra</a>
+      <nav class="nav-links" id="navLinks">
+  <a href="#home" data-i18n="nav_home">Beranda</a>
+  <a href="#about" data-i18n="nav_about">Tentang</a>
+  <a href="#skills" data-i18n="nav_skills">Keahlian</a>
+  <a href="#projects" data-i18n="nav_projects">Proyek</a>
+  <a href="#experience" data-i18n="nav_experience">Aktivitas</a>
+  <a href="#education" data-i18n="nav_education">Pendidikan</a>
+  <a href="#notes" data-i18n="nav_notes">Catatan</a>
+  <a href="#contact" data-i18n="nav_contact">Kontak</a>
+</nav>
+
+
+      <div class="nav-actions">
+        <button id="themeToggle" class="btn-icon" aria-label="Ganti Tema" title="Ganti Mode Gelap/Terang">
+          ☀️
+        </button>
+        <button id="menuToggle" class="btn-icon mobile-only" aria-label="Buka Menu">
+          ☰
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. BERANDA (HOME) -->
+    <section id="home" class="hero section">
+  <div class="container hero-grid">
+    <div class="hero-text">
+      <span class="badge" data-i18n="hero_badge">Siswa Kelas X PPLG A • SMK Negeri 2 Banjarmasin</span>
+      <h1><span data-i18n="hero_greeting">Halo, saya</span> <span class="accent-name">Chandra Riyanata</span></h1>
+      <p class="role" data-i18n="hero_role">Calon Web Developer &amp; Pelajar Pengembangan Perangkat Lunak dan Gim</p>
+      <p class="intro" data-i18n="hero_intro">
+        Saya adalah pelajar Kelas X PPLG A di SMK Negeri 2 Banjarmasin dengan minat utama pada
+        pengembangan web (Web Development). Saat ini saya fokus mempelajari dasar-dasar pemrograman,
+        logika aplikasi, dan membangun karya digital secara bertahap.
+      </p>
+          <div class="hero-buttons">
+        <a href="#projects" class="btn btn-primary" data-i18n="btn_projects">Lihat Proyek Saya</a>
+        <a href="#contact" class="btn btn-outline" data-i18n="btn_contact">Hubungi Saya</a>
+      </div>
+    </div>
+
+        <!-- TEMPAT FOTO FORMAL KAMU -->
+        <div class="hero-photo-wrapper">
+          <div class="photo-frame">
+            <!-- 
+              GANTI 'images/foto-profil.jpg' DENGAN NAMA FILE FOTO FORMAL KAMU.
+              Contoh: kalau foto kamu ada di folder yang sama dengan index.html, tulis src="foto-saya.jpg"
+            -->
+            <img
+              src="gambar/08_Chandra-Riyanata.jpg"
+              alt="Foto Formal Chandra Riyanata"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="photo-placeholder" style="display: none;">
+              <span>Tempat Foto Formal</span>
+              <small>Letakkan file di: images/foto-profil.jpg</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. TENTANG SAYA (ABOUT ME) -->
+    <section id="about" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Tentang Saya</h2>
+        <div class="about-grid">
+          <div class="about-card">
+            <h3>Profil Singkat</h3>
+            <p>
+              Nama saya <strong>Chandra Riyanata</strong>, siswa Kelas X jurusan Pengembangan Perangkat
+              Lunak dan Gim (PPLG) di <strong>SMK Negeri 2 Banjarmasin</strong>. Saya tertarik mempelajari
+              bagaimana sebuah website dirancang, disusun strukturnya, dan dibuat interaktif agar mudah
+              digunakan oleh pengguna.
+            </p>
+            <p>
+              Sebagai pelajar tingkat awal di bidang PPLG, saya terus melatih logika pemrograman melalui
+              praktik langsung di sekolah maupun eksplorasi mandiri. Ke depannya, saya ingin memperdalam
+              kemampuan <em>front-end</em> maupun <em>back-end web development</em> untuk menciptakan
+              aplikasi web yang bermanfaat.
+            </p>
+          </div>
+
+          <div class="about-card">
+            <h3>Biodata Akademik</h3>
+            <ul class="bio-list">
+              <li><strong>Nama Lengkap:</strong> Chandra Riyanata</li>
+              <li><strong>Kelas:</strong> X PPLG A</li>
+              <li><strong>Program Keahlian:</strong> Pengembangan Perangkat Lunak dan Gim (PPLG)</li>
+              <li><strong>Sekolah:</strong> SMK Negeri 2 Banjarmasin</li>
+              <li><strong>Minat Utama:</strong> Web Development</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. KEAHLIAN (SKILLS) -->
+    <section id="skills" class="section">
+      <div class="container">
+        <h2 class="section-title">Keahlian (Skills)</h2>
+        <p class="section-subtitle">
+          Kompetensi teknis dan nonteknis yang sedang saya pelajari dan kembangkan di Kelas X PPLG.
+        </p>
+
+        <div class="skills-grid">
+          <!-- Keterampilan Teknis -->
+          <div class="card">
+            <h3>Keterampilan Teknis</h3>
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>HTML5 (Struktur Halaman Web)</span>
+                <span class="skill-level">Dasar – Menengah</span>
+              </div>
+              <div class="progress-bar"><div class="progress" style="width: 65%;"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>CSS3 (Tata Letak &amp; Desain Responsif)</span>
+                <span class="skill-level">Dasar</span>
+              </div>
+              <div class="progress-bar"><div class="progress" style="width: 60%;"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>JavaScript (Interaktivitas Dasar)</span>
+                <span class="skill-level">Dasar</span>
+              </div>
+              <div class="progress-bar"><div class="progress" style="width: 45%;"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>Scratch (Logika Pemrograman &amp; Game 2D)</span>
+                <span class="skill-level">Menengah</span>
+              </div>
+              <div class="progress-bar"><div class="progress" style="width: 75%;"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-header">
+                <span>Visual Studio Code &amp; Dasar Manajemen File</span>
+                <span class="skill-level">Dasar – Menengah</span>
+              </div>
+              <div class="progress-bar"><div class="progress" style="width: 65%;"></div></div>
+            </div>
+          </div>
+
+          <!-- Keterampilan Nonteknis -->
+          <div class="card">
+            <h3>Keterampilan Nonteknis (Soft Skills)</h3>
+            <ul class="soft-skill-list">
+              <li>
+                <strong>Pemecahan Masalah (Problem Solving):</strong> Terbiasa mencari solusi saat
+                menemukan bug pada logika program atau tampilan kode.
+              </li>
+              <li>
+                <strong>Kemauan Belajar Mandiri:</strong> Aktif mempelajari materi pengembangan web
+                secara bertahap di luar jam praktik.
+              </li>
+              <li>
+                <strong>Ketelitian &amp; Struktur:</strong> Memperhatikan kerapian susunan kode dan
+                alur kerja proyek dari awal hingga selesai.
+              </li>
+              <li>
+                <strong>Adaptasi &amp; Ketekunan:</strong> Mampu menyesuaikan diri dengan target
+                pengerjaan proyek dalam waktu terbatas.
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. PROYEK / KARYA (PROJECTS) -->
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Proyek / Karya</h2>
+        <p class="section-subtitle">
+          Karya yang telah saya kerjakan sebagai implementasi logika pemrograman di Kelas X PPLG.
+        </p>
+
+        <article class="project-featured card">
+          <!-- TEMPAT GAMBAR / SCREENSHOT GAME SCRATCH KAMU -->
+          <div class="project-image">
+            <!-- 
+              GANTI 'images/screenshot-game.png' DENGAN NAMA FILE GAMBAR GAME SCRATCH KAMU.
+              Contoh: src="game-saya.png"
+            -->
+            <img
+              src="gambar/tumbnail.png"
+              alt="Tampilan Game Scratch Karya Chandra Riyanata"
+              onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';"
+            />
+            <div class="image-placeholder" style="display: none;">
+              <span>Tempat Screenshot Game Scratch</span>
+              <small>Letakkan file di: images/screenshot-game.png</small>
+            </div>
+          </div>
+
+          <div class="project-info">
+            <span class="tag">Proyek Utama • Game 2D</span>
+            <!-- SILAKAN GANTI JUDUL GAME DI BAWAH INI SESUAI NAMA GAME KAMU -->
+            <h3>Proyek Game Interaktif Scratch</h3>
+            <p class="project-desc">
+              <strong>Deskripsi &amp; Tujuan:</strong> Membangun game 2D interaktif berbasis logika visual
+              untuk melatih pemahaman algoritma, perulangan, percabangan kondisi, serta interaksi pengguna.
+            </p>
+            <ul class="project-meta">
+              <li><strong>Teknologi / Tools:</strong> Scratch, Aset Sprite &amp; Audio 2D</li>
+              <li><strong>Peran Pribadi:</strong> Perancang konsep permainan, penyusun blok logika, dan penguji alur game (Solo Developer)</li>
+              <li><strong>Fitur Utama:</strong> Kontrol pergerakan karakter, sistem rintangan/objektif, penghitung skor, dan kondisi menang/kalah</li>
+            </ul>
+            <div class="project-actions">
+              <a href="#detail-proyek" class="btn btn-primary">Lihat Detail Proses</a>
+              
+              <a href="https://scratch.mit.edu/projects/1381241658" class="btn btn-outline" target="_blank" rel="noopener">Tautan Proyek</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  
+    <!-- 6. PENGALAMAN DAN AKTIVITAS (DISESUAIKAN UNTUK KELAS X - TANPA PKL) -->
+    <section id="experience" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Aktivitas &amp; Pengalaman Belajar</h2>
+        <div class="timeline">
+          <div class="timeline-item card">
+            <span class="period">2026 • Kelas X PPLG A</span>
+            <h3>Penyusunan Portofolio Digital UKK</h3>
+            <p class="role-label">Peran: Web Developer (Mandiri)</p>
+            <p>
+              Merancang dan membangun website portofolio pribadi menggunakan HTML, CSS, dan JavaScript
+              sebagai media dokumentasi identitas, keterampilan, dan karya selama menempuh pembelajaran
+              di jurusan PPLG.
+            </p>
+          </div>
+
+          <div class="timeline-item card">
+            <span class="period">2026 • Praktik Pembelajaran PPLG</span>
+            <h3>Pengembangan Proyek Game 2D Berbasis Logika</h3>
+            <p class="role-label">Peran: Pembuat Proyek</p>
+            <p>
+              Menerapkan konsep dasar algoritma, variabel, dan percabangan melalui pembuatan proyek game
+              interaktif menggunakan Scratch sebagai fondasi pemrograman.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. PENDIDIKAN -->
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">Pendidikan</h2>
+        <div class="card edu-card">
+          <div class="edu-header">
+            <div>
+              <h3>SMK Negeri 2 Banjarmasin</h3>
+              <p class="edu-major">Program Keahlian: Pengembangan Perangkat Lunak dan Gim (PPLG)</p>
+            </div>
+            <span class="badge">Kelas X PPLG A • 2026 – Sekarang</span>
+          </div>
+          <p class="edu-desc">
+            Mempelajari dasar-dasar pemrograman, algoritma dan logika, pengembangan web dasar (HTML, CSS,
+            JavaScript), serta pembuatan gim sederhana sebagai bekal kompetensi rekayasa perangkat lunak.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- FITUR TAMBAHAN: CATATAN BELAJAR -->
+    <section id="notes" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Catatan Belajar</h2>
+        <div class="card">
+          <span class="period">Refleksi Proyek • November 2026</span>
+          <h3>Dari Logika Blok Scratch ke Struktur Kode Web</h3>
+          <p>
+            Membangun website portofolio ini menjadi langkah nyata bagi saya untuk mempraktikkan minat
+            di bidang Web Development. Melalui pengerjaan halaman ini, saya belajar bagaimana membagi
+            struktur konten dengan HTML semantik, mengatur tampilan yang nyaman dibaca dengan CSS,
+            serta menambahkan fitur mode gelap/terang menggunakan JavaScript.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8. KONTAK (CONTACT) -->
+    <section id="contact" class="section">
+      <div class="container">
+        <h2 class="section-title">Kontak</h2>
+        <p class="section-subtitle">
+          Terima kasih telah mengunjungi portofolio saya. Silakan hubungi saya melalui formulir atau
+          tautan di bawah ini untuk diskusi seputar pembelajaran maupun proyek web.
+        </p>
+
+        <div class="contact-grid">
+          <div class="card">
+            <h3>Informasi Kontak</h3>
+            <p>
+              Anda dapat terhubung dengan saya melalui tautan profesional berikut:
+            </p>
+            <ul class="contact-links">
+              <!-- GANTI ALAMAT EMAIL & LINK GITHUB DENGAN MILIKMU JIKA SUDAH SIAP -->
+              <li><strong>Email:</strong> malapuhmuhakuitan@gmail.com</li>
+              <li><strong>GitHub:</strong> <a href="https://github.com/Chandruy-ai" target="_blank" rel="noopener">github.com/Chandruy-ai</a></li>
+              <li><strong>Sekolah:</strong> SMK Negeri 2 Banjarmasin (Kelas X PPLG A)</li>
+            </ul>
+          </div>
+
+          <form class="card contact-form" id="contactForm">
+            <h3>Kirim Pesan</h3>
+            <div class="form-group">
+              <label for="senderName">Nama</label>
+              <input type="text" id="senderName" placeholder="Masukkan nama Anda" required />
+            </div>
+            <div class="form-group">
+              <label for="senderEmail">Email (Opsional)</label>
+              <input type="email" id="senderEmail" placeholder="Masukkan email Anda" />
+            </div>
+            <div class="form-group">
+              <label for="senderMessage">Pesan</label>
+              <textarea id="senderMessage" rows="4" placeholder="Tulis pesan Anda di sini..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Kirim Pesan</button>
+            <p id="formFeedback" class="form-feedback"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <strong>Chandra Riyanata</strong> • Kelas X PPLG A — SMK Negeri 2 Banjarmasin
+      </div>
+      <div class="footer-links">
+        <a href="#home">Beranda</a>
+        <a href="#projects">Proyek</a>
+        <a href="#contact">Kontak</a>
+      </div>
+      <div class="copyright">
+        &copy; 2026 Chandra Riyanata. Dibuat untuk Portofolio Digital PPLG.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
